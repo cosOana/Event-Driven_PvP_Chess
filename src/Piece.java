@@ -47,4 +47,5 @@ public abstract class Piece {
     {
         return Objects.hash(getClass(), color, position, captured);
     }
+    public abstract boolean moveValidate();
 }
