@@ -34,7 +34,7 @@ public class Position {
     @Override
     public int hashCode()
     {
-        return Objects.hash(row, col);
+        return Objects.hash(getClass(), row, col);
     }
 
 }
