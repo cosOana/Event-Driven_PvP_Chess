@@ -45,7 +45,7 @@ public abstract class Piece {
     @Override
     public int hashCode()
     {
-        return Objects.hash(getClass(), color, position, captured);
+        return Objects.hash(color, position, captured);
     }
     public abstract boolean moveValidate(Position position);
 }
