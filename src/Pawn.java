@@ -21,4 +21,9 @@ public class Pawn extends Piece{
         return Math.abs(position.getCol()-this.position.getCol())==1 && (position.getRow()-this.position.getRow())==direction;
 
     }
+    @Override
+    public String getPieceName()
+    {
+        return "pawn";
+    }
 }

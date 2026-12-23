@@ -48,4 +48,9 @@ public abstract class Piece {
         return Objects.hash(color, position, captured);
     }
     public abstract boolean moveValidate(Position position);
+    public abstract String getPieceName();
+    public String getImagePath()
+    {
+        return "/images/" + color + "_" +getPieceName() + ".png";
+    }
 }
