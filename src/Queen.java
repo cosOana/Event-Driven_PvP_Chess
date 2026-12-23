@@ -10,4 +10,9 @@ public class Queen extends Piece{
                     (Math.abs(this.position.getRow()-position.getRow())
                             ==Math.abs(this.position.getCol()-position.getCol())));
         }
+    @Override
+    public String getPieceName()
+    {
+        return "queen";
+    }
 }
