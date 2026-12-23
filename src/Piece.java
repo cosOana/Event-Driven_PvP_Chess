@@ -51,6 +51,6 @@ public abstract class Piece {
     public abstract String getPieceName();
     public String getImagePath()
     {
-        return "/images/" + color + "_" +getPieceName() + ".png";
+        return "images/" + color + "_" +getPieceName() + ".png";
     }
 }
